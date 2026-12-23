@@ -14,19 +14,15 @@
 <meta property="og:image:height" content="630">
 <!-- Google Analytics 4: dán đoạn mã gtag.js tại đây -->
 <!-- Microsoft Clarity: dán đoạn mã Clarity tại đây -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro@5/vietnamese-500.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro@5/vietnamese-700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro@5/latin-500.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro@5/latin-700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif@5/vietnamese-400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif@5/vietnamese-400-italic.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif@5/latin-400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif@5/latin-400-italic.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:wght@700&display=swap">
 <style>
 :root{
   --kem:#FAF6EE; --muc:#2A2622; --xam:#6E665C; --vien:#E8E3D8;
   --ngo:#D9A527; --chumngay:#8A8A4E; --gac:#E8762C; --daubiec:#3F3A78; --lacam:#7A2E4A; --xanh:#2E7D3A;
-  --sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --sans:"Noto Serif",Georgia,"Times New Roman",serif;
+  --tieude:"Playfair Display",Georgia,"Times New Roman",serif;
   --serif:"Noto Serif",Georgia,"Times New Roman",serif;
 }
 *{box-sizing:border-box}
@@ -62,8 +58,8 @@ a{color:inherit}
 @media (min-width:900px){.mandau .khunganh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(20,14,8,.85) 100%)}
   .mandau .noidung{position:absolute;left:0;right:0;bottom:0;z-index:1;padding-bottom:48px}}
 .nhan{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
-.mandau h1{font-family:var(--sans);font-weight:700;font-size:clamp(32px,7vw,58px);line-height:1.15;margin:14px 0 18px;letter-spacing:-.01em}
-.mandau h1 span{display:block;font-size:.55em;font-weight:500;opacity:.92;margin-top:10px;letter-spacing:0}
+.mandau h1{font-family:var(--tieude);font-weight:700;font-size:clamp(32px,7vw,58px);line-height:1.15;margin:14px 0 18px;letter-spacing:-.01em}
+.mandau h1 span{display:block;font-family:var(--sans);font-size:.55em;font-weight:500;opacity:.92;margin-top:10px;letter-spacing:0}
 .sapo-bai{font-family:var(--sans);font-weight:500;font-size:20px;line-height:1.65;margin:0 0 8px;padding-bottom:4px}
 .tacgia{font-family:var(--sans);font-size:13px;opacity:.8}
 .cuon{font-family:var(--sans);font-size:12px;opacity:.7;margin-top:26px;letter-spacing:.1em}
@@ -76,15 +72,15 @@ a{color:inherit}
 main{padding:56px 0 24px}
 .cot{max-width:680px;margin:0 auto;padding:0 22px}
 .cot p{margin:0 0 1.25em}
-.mo-dau-chu::first-letter{font-family:var(--sans);font-weight:700;float:left;font-size:3.4em;line-height:.9;margin:.08em .12em 0 0;color:var(--xanh)}
+.mo-dau-chu::first-letter{font-family:var(--tieude);font-weight:700;float:left;font-size:3.4em;line-height:.9;margin:.08em .12em 0 0;color:var(--xanh)}
 
 /* Đầu chương */
 .chuong{scroll-margin-top:70px;padding-top:40px}
 .dauchuong{max-width:680px;margin:0 auto 28px;padding:0 22px}
-.dauchuong .so{font-family:var(--sans);font-weight:700;font-size:72px;line-height:1;color:var(--mau)}
+.dauchuong .so{font-family:var(--tieude);font-weight:700;font-size:72px;line-height:1;color:var(--mau)}
 .dauchuong .vach{width:64px;height:6px;background:var(--mau);border-radius:3px;margin:14px 0 12px}
 .dauchuong .ten{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--xam)}
-.dauchuong h2{font-family:var(--sans);font-weight:700;font-size:clamp(26px,5vw,36px);line-height:1.25;margin:6px 0 0}
+.dauchuong h2{font-family:var(--tieude);font-weight:700;font-size:clamp(26px,5vw,36px);line-height:1.25;margin:6px 0 0}
 
 /* Trích dẫn */
 blockquote{margin:36px auto;max-width:680px;padding:0 22px}
@@ -118,7 +114,7 @@ figcaption{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--x
 mark.dien{background:#fff3c4;color:#7a5a00;padding:0 4px;border-radius:3px}
 .ket .cot{text-align:left}
 .ket figure{margin-top:0}
-.thongdiep{font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.5;color:var(--lacam);margin-top:1.4em!important}
+.thongdiep{font-family:var(--tieude);font-weight:700;font-size:20px;line-height:1.5;color:var(--lacam);margin-top:1.4em!important}
 .phieu{font-family:var(--sans);font-size:15px;color:var(--xam);margin:18px 0 0}
 .phieu a{color:var(--xanh);font-weight:700}
 .nguon ol{margin:6px 0 10px;padding-left:20px}
@@ -129,7 +125,7 @@ mark.dien{background:#fff3c4;color:#7a5a00;padding:0 4px;border-radius:3px}
 .ket>.tuyenbo{max-width:636px}
 .ket .cham{display:flex;gap:10px;justify-content:center;margin-bottom:22px}
 .ket .cham i{width:14px;height:14px;border-radius:50%}
-.khauhieu{font-family:var(--sans);font-weight:700;font-size:clamp(28px,6vw,44px);line-height:1.25;max-width:640px;margin:0 auto 26px}
+.khauhieu{font-family:var(--tieude);font-weight:700;font-size:clamp(28px,6vw,44px);line-height:1.25;max-width:640px;margin:0 auto 26px}
 .nut{display:inline-block;font-family:var(--sans);font-weight:700;font-size:16px;text-decoration:none;background:var(--xanh);color:#fff;padding:14px 26px;border-radius:999px}
 .tuyenbo{max-width:636px;margin:40px auto 0;font-family:var(--sans);font-size:13px;line-height:1.6;color:var(--xam);border:1px solid var(--vien);border-radius:12px;padding:16px 18px;text-align:left}
 .mucluc-dau{max-width:636px;margin:28px auto 8px;font-family:var(--sans);font-size:16px;background:#fff;border-radius:14px;padding:18px 20px}
