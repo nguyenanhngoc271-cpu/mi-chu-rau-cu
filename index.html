@@ -90,7 +90,9 @@ blockquote footer{font-family:var(--sans);font-size:13px;color:var(--xam);margin
 /* Ảnh */
 figure{margin:36px auto;max-width:1000px}
 figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-figure img.dohoa{aspect-ratio:4/5;max-width:560px;margin:0 auto;object-fit:contain}
+figure img.dohoa{aspect-ratio:16/9;object-fit:contain}
+figure.doc{max-width:600px}
+figure.doc img{aspect-ratio:3/4}
 figcaption{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--xam);max-width:680px;margin:10px auto 0;padding:0 22px}
 .tam{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;background:#fff3c4;color:#7a5a00;padding:2px 8px;border-radius:4px;margin-right:6px}
 .khungtam{aspect-ratio:4/5;max-width:560px;margin:0 auto;border:2px dashed #c9bfae;border-radius:12px;display:grid;place-items:center;
@@ -119,6 +121,9 @@ mark.dien{background:#fff3c4;color:#7a5a00;padding:0 4px;border-radius:3px}
 .phieu a{color:var(--xanh);font-weight:700}
 .nguon ol{margin:6px 0 10px;padding-left:20px}
 .nguon li{margin:3px 0}
+.cot p,.sapo-bai,.hop li{text-align:justify;text-justify:inter-word;hyphens:none}
+.ket .cot p{text-align:justify}
+.ket .thongdiep{text-align:left}
 /* Phần kết */
 .ket{text-align:center;padding:48px 0 40px}
 .ket>.khauhieu,.ket>.tuyenbo,.ket>.nguon,.ket>.phieu{margin-left:auto;margin-right:auto;padding-left:22px;padding-right:22px}
@@ -204,9 +209,8 @@ footer.chan{text-align:center;font-family:var(--sans);font-size:12px;color:var(-
       <p>Bài viết này không trả lời bằng một lời khẳng định. Người viết mở một gói Mì Chũ Rau Củ của Tây Nguyên Food trong bếp nhà, rồi lần theo từng màu sợi: sợi làm từ gì, gạo đến từ đâu, ai đưa gói mì đến Hà Nội, và nấu thế nào cho cả nhà. Mỗi chặng chỉ dùng thông tin có nguồn, và nói rõ cả những điều chưa được công bố.</p>
     </div>
     <figure>
-      <!-- ĐỔI ĐỒ HỌA: xóa dòng khungtam bên dưới, thay bằng <img class="dohoa" src="images/do-hoa-1.webp" alt="..."> -->
-      <div class="khungtam doc">Đồ họa 1<br>Biểu đồ: 73,3% lo phẩm màu, 70,0% khó phân biệt<br>(ảnh từ Canva sẽ đặt ở đây)</div>
-      <figcaption><span class="tam">ĐỒ HỌA TẠM</span>Hai nỗi lo lớn nhất khi chọn sợi rau củ. Nguồn: khảo sát của tác giả với 30 người 35–50 tuổi tại Hà Nội, tháng 12/2026.</figcaption>
+      <img class="dohoa" src="images/do-hoa-1.webp" width="1366" height="768" alt="Biểu đồ thanh ngang: 73,3% người trả lời lo sợi rau củ dùng phẩm màu, 70,0% khó phân biệt sản phẩm làm từ rau củ thật">
+      <figcaption>Hai nỗi lo lớn nhất khi chọn sợi rau củ. Nguồn: khảo sát của tác giả với 30 người 35–50 tuổi tại Hà Nội, tháng 12/2026.</figcaption>
     </figure>
   </section>
 
@@ -219,29 +223,27 @@ footer.chan{text-align:center;font-family:var(--sans);font-size:12px;color:var(-
     </div>
     <div class="hoi"><span>Người mua hỏi</span>“Sợ màu rau củ là phẩm màu, ảnh trên mạng đẹp nhưng nhận hàng không giống.”</div>
     <div class="cot">
-      <p>Gói Mì Chũ Rau Củ loại 5 vị nặng 600 gam. Mở túi ra, thứ đầu tiên thấy không phải những sợi rời mà là các vắt mì cuộn tròn, mỗi vắt một màu: vàng, xanh rêu, cam, xanh tím và tím đỏ.</p>
+      <p>Gói Mì Chũ Rau Củ loại 5 vị nặng 600 gam. Mở túi ra, thứ đầu tiên thấy không phải những sợi rời mà là các vắt mì cuộn tròn, mỗi vắt một màu: vàng, đỏ cam, xanh lam, xanh rêu và tím.</p>
     </div>
-    <figure>
-      <!-- ĐỔI ẢNH: xóa dòng khungtam bên dưới, thay bằng <img src="images/anh-3.webp" alt="..."> (alt lấy theo Bảng phụ lục 7.3) -->
-      <div class="khungtam ngang">Ảnh 3<br>Cận cảnh một vắt mì khô cuộn tròn<br>(ảnh chụp sẽ đặt ở đây)</div>
-      <figcaption><span class="tam">ẢNH TẠM</span>Một vắt mì khô: sợi gạo dẹt, mỏng, cuộn thành từng lớp.</figcaption>
+    <figure class="doc">
+      <img src="images/anh-3.webp" alt="Nhiều vắt mì khô nhiều màu chồng lên nhau, thấy rõ từng sợi dẹt">
+      <figcaption>Các vắt mì chồng lên nhau: sợi gạo dẹt, mỏng, xếp lớp trong từng vắt.</figcaption>
     </figure>
     <div class="cot">
       <p>Mặt trước bao bì ghi thành phần gồm gạo nguyên chất 70% và rau củ 30%. Năm loại rau củ được liệt kê là ngô, chùm ngây, gấc, đậu biếc và lá cẩm. Tây Nguyên Food cũng cam kết sản phẩm không dùng chất tạo màu, chất bảo quản hay chất phụ gia.</p>
-      <p>Để người đọc tự kiểm tra bằng mắt, người viết đặt từng vắt mì cạnh một loại rau củ có màu gần giống, mua ở chợ: cà rốt, bí đỏ, củ dền, bắp cải tím, rau ngót. Đây không phải nguyên liệu thương hiệu dùng, chỉ là vật để so màu.</p>
+      <p>Để người đọc tự kiểm tra bằng mắt, người viết đặt các vắt mì cạnh rau củ có màu gần giống, mua ở chợ: lá cải xanh, cà rốt, cà tím và khoai lang. Đây không phải nguyên liệu thương hiệu dùng, chỉ là vật để so màu.</p>
     </div>
-    <figure class="rong">
+    <figure class="doc">
       <img src="images/anh-2.webp" alt="Các vắt mì khô nhiều màu xếp thành hàng, mỗi vắt đặt cạnh một loại rau củ cùng màu để so sánh">
-      <figcaption><span class="tam">ẢNH TẠM</span>Mỗi vắt mì đặt cạnh một loại rau củ cùng màu để so sánh. Rau củ trong ảnh mua ở chợ, không phải nguyên liệu của sản phẩm.</figcaption>
+      <figcaption>Các vắt mì đặt cạnh rau củ có màu gần giống để so sánh. Rau củ trong ảnh mua ở chợ, không phải nguyên liệu của sản phẩm.</figcaption>
     </figure>
     <div class="cot">
-      <p>Nếu đối chiếu theo màu tự nhiên, năm màu trong gói khớp với năm nguyên liệu trên nhãn: vàng của ngô, xanh của lá chùm ngây, cam của gấc, xanh tím của hoa đậu biếc và tím đỏ của lá cẩm. Tuy vậy, nhãn không ghi riêng màu nào làm từ loại nào, cũng không ghi tỷ lệ của từng loại. Phép đối chiếu trên là của người viết.</p>
+      <p>Nếu đối chiếu theo màu tự nhiên, năm màu trong gói khớp với năm nguyên liệu trên nhãn: vàng của ngô, đỏ cam của gấc, xanh lam của hoa đậu biếc, xanh rêu của lá chùm ngây và tím của lá cẩm. Tuy vậy, nhãn không ghi riêng màu nào làm từ loại nào, cũng không ghi tỷ lệ của từng loại. Phép đối chiếu trên là của người viết.</p>
       <p>Nhãn còn một dòng đáng chú ý: màu của sợi có thể khác nhau theo mùa vụ. Điều này dễ hiểu, vì màu của nông sản không giống hệt nhau giữa các vụ.</p>
     </div>
     <figure>
-      <!-- ĐỔI ĐỒ HỌA: xóa dòng khungtam bên dưới, thay bằng <img class="dohoa" src="images/do-hoa-2.webp" alt="..."> -->
-      <div class="khungtam doc">Đồ họa 2<br>Năm ô màu vắt mì và năm loại rau củ trên nhãn<br>(ảnh từ Canva sẽ đặt ở đây)</div>
-      <figcaption><span class="tam">ĐỒ HỌA TẠM</span>Đối chiếu theo màu tự nhiên của người viết; nhãn không ghi màu nào làm từ loại rau củ nào.</figcaption>
+      <img class="dohoa" src="images/do-hoa-2.webp" width="1366" height="768" alt="Năm ô màu của các vắt mì, mỗi ô kèm tên loại rau củ trên nhãn có màu tương ứng: ngô, gấc, đậu biếc, chùm ngây, lá cẩm">
+      <figcaption>Đối chiếu theo màu tự nhiên của người viết; nhãn không ghi màu nào làm từ loại rau củ nào.</figcaption>
     </figure>
     <div class="hop" style="--mau:var(--ngo)">
       <h3>Trên nhãn loại 5 vị ghi gì</h3>
@@ -267,9 +269,8 @@ footer.chan{text-align:center;font-family:var(--sans);font-size:12px;color:var(-
       <p>Bên cạnh mì gạo truyền thống, người làm mì Chũ đã phát triển các dòng mì từ rau, củ, quả như mì gấc, mì hoa đậu biếc, mì chùm ngây, mì nghệ và mì gạo lứt. Ba trong số đó là gấc, đậu biếc và chùm ngây, cũng có mặt trên nhãn gói mì đang mở trong bếp. Món mì mà nhiều gia đình Hà Nội đã quen vì thế có một địa chỉ cụ thể trên bản đồ, không phải một khái niệm “làng nghề” chung chung.</p>
     </div>
     <figure>
-      <!-- ĐỔI ĐỒ HỌA: xóa dòng khungtam bên dưới, thay bằng <img class="dohoa" src="images/do-hoa-3.webp" alt="..."> -->
-      <div class="khungtam doc">Đồ họa 3<br>Bản đồ hành trình từ vùng đồi Chũ về Hà Nội<br>(ảnh từ Canva sẽ đặt ở đây)</div>
-      <figcaption><span class="tam">ĐỒ HỌA TẠM</span>Vùng đồi Chũ và Hà Nội. Nền bản đồ © OpenStreetMap contributors.</figcaption>
+      <img class="dohoa" src="images/do-hoa-3.webp" width="1366" height="768" alt="Bản đồ đánh dấu vùng đồi Chũ và Hà Nội">
+      <figcaption>Từ vùng đồi Chũ về Hà Nội.</figcaption>
     </figure>
     <div class="cot">
       <p>Có một điều người đọc cần biết: nhãn và website của Tây Nguyên Food chưa nêu tên cơ sở hay hộ làm sợi mì tại vùng Chũ. Thông tin về làng nghề ở trên là thông tin chung của cả vùng, lấy từ báo chí. Nó cho biết sợi mì thuộc về truyền thống nào, nhưng chưa cho biết bàn tay nào làm ra gói mì này.</p>
@@ -285,15 +286,15 @@ footer.chan{text-align:center;font-family:var(--sans);font-size:12px;color:var(-
     </div>
     <div class="hoi"><span>Người mua cần</span>“Có tem truy xuất nguồn gốc quét mã được, ghi rõ địa chỉ cơ sở sản xuất.”</div>
     <div class="cot">
-      <p>Thấy gói mì, nhiều người sẽ hỏi: vì sao một thương hiệu mang tên Tây Nguyên lại bán đặc sản của vùng đồi phía bắc? Câu trả lời nằm ở cách Tây Nguyên Food tự giới thiệu. Ra đời năm 2019 với tôn chỉ “Ăn sạch – Sống khoẻ”, thương hiệu chọn ba giá trị cốt lõi là Tự nhiên, Dinh dưỡng và Uy tín, trong đó Tự nhiên nghĩa là sản phẩm chế biến thủ công tại các làng nghề truyền thống. Tây Nguyên không phải nơi làm ra sợi mì; Tây Nguyên Food là đơn vị tìm sản phẩm từ làng nghề, đóng gói và đưa đến người mua.</p>
+      <p>Nhiều người sẽ hỏi: vì sao một thương hiệu mang tên Tây Nguyên lại bán đặc sản của vùng đồi phía bắc? Câu trả lời nằm ở cách Tây Nguyên Food tự giới thiệu. Ra đời năm 2019 với tôn chỉ “Ăn sạch – Sống khoẻ”, thương hiệu chọn ba giá trị cốt lõi là Tự nhiên, Dinh dưỡng và Uy tín, trong đó Tự nhiên nghĩa là sản phẩm chế biến thủ công tại các làng nghề truyền thống. Tây Nguyên không phải nơi làm ra sợi mì; Tây Nguyên Food là đơn vị tìm sản phẩm từ làng nghề, đóng gói và đưa đến người mua.</p>
       <p>Vậy trên gói mì, điều gì đã được công bố? Nhãn ghi thành phần và tỷ lệ gạo, rau củ. Nhà máy đóng gói đạt tiêu chuẩn ISO 22000:2018 và HACCP; đơn vị đóng gói và chịu trách nhiệm là Công ty Trách nhiệm hữu hạn Xuất nhập khẩu Tây Nguyên tại Thành phố Hồ Chí Minh. Hạn dùng là 12 tháng kể từ ngày sản xuất, bảo quản nơi khô ráo, tránh ánh sáng trực tiếp.</p>
     </div>
-    <figure class="rong">
-      <img src="images/anh-4.webp" alt="Nhiều vắt mì khô nhiều màu chồng lên nhau, thấy rõ từng sợi dẹt">
-      <figcaption><span class="tam">ẢNH TẠM</span>Các vắt mì chồng lên nhau: sợi gạo dẹt, mỏng, xếp lớp trong từng vắt.</figcaption>
+    <figure class="doc">
+      <img src="images/anh-4.webp" alt="Mặt trước bao bì Mì Chũ Rau Củ loại 5 vị, ghi thành phần gạo nguyên chất 70% và rau củ 30%">
+      <figcaption>Mặt trước bao bì loại 5 vị: thành phần, hướng dẫn dùng, hạn dùng và tiêu chuẩn của nhà máy đóng gói.</figcaption>
     </figure>
     <div class="cot">
-      <p>Điều chưa được công bố cũng cần nói rõ: tên cơ sở làm sợi mì, tỷ lệ của từng loại rau củ, màu nào làm từ loại nào, và thành phần cụ thể của loại 8 vị. Người mua muốn chắc chắn hơn có thể hỏi thương hiệu ba câu: sợi mì do cơ sở nào làm, mỗi màu dùng loại rau củ nào với tỷ lệ bao nhiêu, và lô hàng có kết quả kiểm nghiệm hay không.</p>
+      <p>Điều chưa được công bố cũng cần nói rõ: tên cơ sở làm sợi mì, tỷ lệ của từng loại rau củ, màu nào làm từ loại nào, và thành phần cụ thể của loại 8 vị. Người mua muốn chắc chắn hơn có thể hỏi thương hiệu ba câu: sợi mì do cơ sở nào làm, mỗi màu dùng loại rau củ nào với tỷ lệ bao nhiêu, và lô hàng có kết quả kiểm nghiệm hay không. Bao bì có in mã QR, nhưng mã này hiện dẫn về trang chủ website, chưa dẫn đến thông tin nguồn gốc của sản phẩm.</p>
     </div>
   </section>
 
@@ -313,28 +314,26 @@ footer.chan{text-align:center;font-family:var(--sans);font-size:12px;color:var(-
       <video src="video/tu-vat-mi-den-bat-mi.mp4" poster="video/anh-bia-video.jpg" controls playsinline preload="metadata" aria-label="Video khoảng 20 giây: thả vắt mì vào nồi nước sôi, vắt mì bung thành sợi, rồi thành bát mì trộn hoàn chỉnh"></video>
     </div>
     <div class="cot">
-      <p>Sau khi trụng, sợi mềm và vẫn giữ màu, chỉ nhạt hơn lúc còn khô. Một người tham gia khảo sát muốn biết “thông tin khẩu phần tính theo sợi khô”. Để trả lời câu hỏi đó, người viết tự cân khi nấu thử: một vắt mì khô nặng khoảng <mark class="dien">[điền] gam</mark>, và <mark class="dien">[điền] vắt</mark> đủ cho một người ăn.</p>
+      <p>Sau khi trụng, sợi mềm và vẫn giữ màu, chỉ nhạt hơn lúc còn khô. Một người tham gia khảo sát muốn biết “thông tin khẩu phần tính theo sợi khô”. Để trả lời câu hỏi đó, người viết tự cân khi nấu thử: một vắt mì khô nặng khoảng 100 gam, vừa đủ cho một người ăn. Gói 600 gam vì thế nấu được khoảng sáu suất.</p>
     </div>
-    <figure>
-      <!-- ĐỔI ẢNH: xóa dòng khungtam bên dưới, thay bằng <img src="images/anh-5.webp" alt="..."> (alt lấy theo Bảng phụ lục 7.3) -->
-      <div class="khungtam ngang">Ảnh 5<br>Bát mì đã trụng cạnh vài vắt mì khô<br>(ảnh chụp sẽ đặt ở đây)</div>
-      <figcaption><span class="tam">ẢNH TẠM</span>Trước và sau khi nấu, chụp trong cùng một ánh sáng.</figcaption>
+    <figure class="doc">
+      <img src="images/anh-5.webp" alt="Bát mì đã trụng đặt cạnh vài vắt mì khô cuộn tròn">
+      <figcaption>Bát mì loại 5 vị sau khi trụng, cạnh các vắt mì còn khô; nắm sợi thẳng phía sau là loại 8 vị.</figcaption>
     </figure>
     <div class="cot">
       <p>Với gia đình chưa quen, có thể bắt đầu từ một món nước nấu như khi nấu bún, phở. Sợi mì làm chủ yếu từ gạo, nên vẫn là vị sợi gạo quen thuộc trong bữa cơm nhà. Nếu ngại mua nhiều khi chưa biết cả nhà có thích hay không, gói 600 gam của loại 5 vị là lựa chọn nhỏ hơn gói 1 kilôgam của loại 8 vị.</p>
     </div>
-    <figure>
-      <img src="images/anh-6.webp" alt="Tay dùng đũa gắp sợi mì vừa trụng lên khỏi nồi nước sôi">
-      <figcaption><span class="tam">ẢNH TẠM</span>Gắp sợi lên khỏi nồi sau vài phút trụng.</figcaption>
+    <figure class="doc">
+      <img src="images/anh-6.webp" alt="Đũa gắp sợi mì vừa trụng lên khỏi nồi nước sôi">
+      <figcaption>Gắp sợi lên khỏi nồi sau vài phút trụng.</figcaption>
     </figure>
   </section>
 
-  <!-- ============ PHẦN KẾT ============
-     Hai chỗ href="#" bên dưới: thay # bằng đường dẫn trang sản phẩm và đường dẫn phiếu sau đọc. -->
+  <!-- ============ PHẦN KẾT ============ -->
   <section class="ket chuong" id="ket" style="--mau:var(--lacam)">
-    <figure>
-      <!-- ĐỔI ẢNH: xóa dòng khungtam bên dưới, thay bằng <img src="images/anh-7.webp" alt="..."> (alt lấy theo Bảng phụ lục 7.3) -->
-      <div class="khungtam ngang">Ảnh 7<br>Đũa gắp sợi mì nhiều màu từ bát, gói mì phía sau<br>(ảnh chụp sẽ đặt ở đây)</div>
+    <figure class="doc">
+      <img src="images/anh-7.webp" alt="Đũa gắp sợi mì tròn màu hồng của loại 8 vị lên từ bát, phía sau là gói Mì Chũ Rau Củ loại 5 vị">
+      <figcaption>Sợi tròn màu hồng trên đũa thuộc Mì Chũ Rau Củ loại 8 vị; gói phía sau là loại 5 vị. Thành phần cụ thể của loại 8 vị chưa được công bố.</figcaption>
     </figure>
     <div class="cot ket-chu">
       <p>Bát mì lại về trên bàn ăn, nơi hành trình bắt đầu. Lần theo năm màu sợi, người đọc đã đi qua nhãn bao bì với gạo nguyên chất 70% và rau củ 30%, qua vùng đồi Chũ với gạo bao thai Hồng và một làng nghề làm gần 30 tấn mì mỗi ngày, rồi về lại bếp nhà với vài phút trụng sợi. Vẫn còn những câu gói mì chưa trả lời, và người mua có quyền hỏi tiếp.</p>
@@ -342,8 +341,8 @@ footer.chan{text-align:center;font-family:var(--sans);font-size:12px;color:var(-
     </div>
     <div class="cham" aria-hidden="true"><i style="background:var(--ngo)"></i><i style="background:var(--chumngay)"></i><i style="background:var(--gac)"></i><i style="background:var(--daubiec)"></i><i style="background:var(--lacam)"></i></div>
     <p class="khauhieu">Mỗi màu sợi, một nguồn cội rõ ràng</p>
-    <a class="nut" href="#" target="_blank" rel="noopener">Xem thông tin Mì Chũ Rau Củ</a>
-    <p class="phieu">Đọc xong, bạn giúp người viết trả lời <a href="#" target="_blank" rel="noopener">phiếu sau đọc</a> (khoảng 2 phút).</p>
+    <a class="nut" href="https://taynguyenfood.vn/my-chu-rau-cu-5-vi-600gr" target="_blank" rel="noopener">Xem thông tin Mì Chũ Rau Củ</a>
+    <p class="phieu">Đọc xong, bạn giúp người viết trả lời <a href="https://forms.gle/WYKKUd3YGyPkhnbv7" target="_blank" rel="noopener">phiếu sau đọc</a> (khoảng 2 phút).</p>
     <div class="tuyenbo">Sản phẩm học tập thuộc học phần Xây dựng sản phẩm truyền thông, không phải nội dung quảng cáo chính thức của Tây Nguyên Food.</div>
     <div class="nguon"><b>Nguồn tham khảo</b>
       <ol>
