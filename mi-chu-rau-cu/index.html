@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mì Chũ Rau Củ Tây Nguyên Food: từ màu sợi đến nguồn cội</title>
+<meta name="description" content="Lần theo từng màu sợi của Mì Chũ Rau Củ Tây Nguyên Food để biết sợi làm từ gì, ở đâu, bởi ai, và cách nấu hợp bữa cơm nhà. Sản phẩm học tập.">
+<!-- Ảnh và mô tả hiện khi dán link (điền đường dẫn thật khi đưa lên GitHub Pages) -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Từ màu sợi đến nguồn cội: Hành trình để biết rõ Mì Chũ Rau Củ Tây Nguyên Food">
+<meta property="og:description" content="Mỗi màu sợi, một nguồn cội rõ ràng. Đọc bài về sợi làm từ gì, ở đâu, bởi ai.">
+<meta property="og:image" content="https://nguyenanhngoc271-cpu.github.io/mi-chu-rau-cu/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<!-- Google Analytics 4: dán đoạn mã gtag.js tại đây -->
+<!-- Microsoft Clarity: dán đoạn mã Clarity tại đây -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:wght@700&display=swap">
+<style>
+:root{
+  --kem:#FAF6EE; --muc:#2A2622; --xam:#6E665C; --vien:#E8E3D8;
+  --ngo:#D9A527; --chumngay:#8A8A4E; --gac:#E8762C; --daubiec:#3F3A78; --lacam:#7A2E4A; --xanh:#2E7D3A;
+  --sans:"Noto Serif",Georgia,"Times New Roman",serif;
+  --tieude:"Playfair Display",Georgia,"Times New Roman",serif;
+  --serif:"Noto Serif",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--kem);color:var(--muc);font-family:var(--serif);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+
+/* Thanh tiến độ đọc */
+#tiendo{position:fixed;top:0;left:0;height:3px;width:0;z-index:30;
+  background:linear-gradient(90deg,var(--ngo),var(--chumngay),var(--gac),var(--daubiec),var(--lacam))}
+
+/* Thanh trên */
+.thanhtren{position:fixed;top:3px;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;
+  padding:10px 18px;font-family:var(--sans);font-size:13px;letter-spacing:.02em;
+  background:rgba(250,246,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--vien);
+  transform:translateY(-120%);transition:transform .3s}
+.thanhtren.hien{transform:none}
+.thanhtren b{font-weight:700;color:var(--xanh)}
+.nutmucluc{font:inherit;font-weight:500;border:1px solid var(--muc);background:none;border-radius:999px;padding:6px 14px;cursor:pointer}
+#mucluc{position:fixed;top:56px;right:12px;z-index:25;width:min(320px,calc(100vw - 24px));background:#fff;border-radius:14px;
+  box-shadow:0 12px 40px rgba(0,0,0,.15);padding:10px;font-family:var(--sans);font-size:15px;display:none}
+#mucluc.mo{display:block}
+#mucluc a{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;text-decoration:none}
+#mucluc a:hover,#mucluc a.dangdoc{background:var(--kem)}
+#mucluc i{width:10px;height:10px;border-radius:50%;flex:none}
+
+/* Màn hình đầu */
+.mandau{background:#1d1712;color:#fff}
+.mandau .khunganh{position:relative;max-width:1200px;margin:0 auto}
+.mandau img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.mandau .noidung{max-width:760px;margin:0 auto;padding:26px 22px 40px}
+@media (min-width:900px){.mandau .khunganh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(20,14,8,.85) 100%)}
+  .mandau .noidung{position:absolute;left:0;right:0;bottom:0;z-index:1;padding-bottom:48px}}
+.nhan{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
+.mandau h1{font-family:var(--tieude);font-weight:700;font-size:clamp(32px,7vw,58px);line-height:1.15;margin:14px 0 18px;letter-spacing:-.01em}
+.mandau h1 span{display:block;font-family:var(--sans);font-size:.55em;font-weight:500;opacity:.92;margin-top:10px;letter-spacing:0}
+.sapo-bai{font-family:var(--sans);font-weight:500;font-size:20px;line-height:1.65;margin:0 0 8px;padding-bottom:4px}
+.tacgia{font-family:var(--sans);font-size:13px;opacity:.8}
+.cuon{font-family:var(--sans);font-size:12px;opacity:.7;margin-top:26px;letter-spacing:.1em}
+
+/* Dải năm màu */
+.dainammau{display:flex;height:10px}
+.dainammau i{flex:1}
+
+/* Khung bài */
+main{padding:56px 0 24px}
+.cot{max-width:680px;margin:0 auto;padding:0 22px}
+.cot p{margin:0 0 1.25em}
+.mo-dau-chu::first-letter{font-family:var(--tieude);font-weight:700;float:left;font-size:3.4em;line-height:.9;margin:.08em .12em 0 0;color:var(--xanh)}
+
+/* Đầu chương */
+.chuong{scroll-margin-top:70px;padding-top:40px}
+.dauchuong{max-width:680px;margin:0 auto 28px;padding:0 22px}
+.dauchuong .so{font-family:var(--tieude);font-weight:700;font-size:72px;line-height:1;color:var(--mau)}
+.dauchuong .vach{width:64px;height:6px;background:var(--mau);border-radius:3px;margin:14px 0 12px}
+.dauchuong .ten{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--xam)}
+.dauchuong h2{font-family:var(--tieude);font-weight:700;font-size:clamp(26px,5vw,36px);line-height:1.25;margin:6px 0 0}
+
+/* Trích dẫn */
+blockquote{margin:36px auto;max-width:680px;padding:0 22px}
+blockquote p{font-style:italic;font-size:24px;line-height:1.5;margin:0;padding-left:22px;border-left:4px solid var(--mau,var(--gac))}
+blockquote footer{font-family:var(--sans);font-size:13px;color:var(--xam);margin-top:12px;padding-left:26px}
+
+/* Ảnh */
+figure{margin:36px auto;max-width:1000px}
+figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+figure img.dohoa{aspect-ratio:16/9;object-fit:contain}
+figure.doc{max-width:600px}
+figure.doc img{aspect-ratio:3/4}
+figcaption{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--xam);max-width:680px;margin:10px auto 0;padding:0 22px}
+.tam{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;background:#fff3c4;color:#7a5a00;padding:2px 8px;border-radius:4px;margin-right:6px}
+.khungtam{aspect-ratio:4/5;max-width:560px;margin:0 auto;border:2px dashed #c9bfae;border-radius:12px;display:grid;place-items:center;
+  font-family:var(--sans);font-size:15px;color:var(--xam);text-align:center;padding:24px;background:repeating-linear-gradient(45deg,#f4efe4 0 12px,#f8f4ec 12px 24px)}
+
+/* Video dọc */
+.video{max-width:400px;margin:36px auto}
+.video video{width:100%;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);background:#000}
+
+/* Hộp thông tin */
+.hop{max-width:636px;margin:32px auto;background:#fff;border-radius:14px;padding:22px 24px;font-family:var(--sans);font-size:16px;line-height:1.6;border-top:6px solid var(--mau)}
+.hop h3{margin:0 0 10px;font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+.hop ul{margin:0;padding-left:20px}
+.hop li{margin:4px 0}
+
+/* Câu hỏi mở chương */
+.hoi{max-width:636px;margin:0 auto 28px;padding:16px 20px;background:#fff;border-left:5px solid var(--mau);border-radius:0 12px 12px 0;font-style:italic;font-size:18px;line-height:1.5}
+.hoi span{display:block;font-style:normal;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--xam);margin-bottom:6px}
+.khungtam.ngang{aspect-ratio:3/2;max-width:1000px;border-radius:0}
+.khungtam.doc{aspect-ratio:4/5}
+mark.dien{background:#fff3c4;color:#7a5a00;padding:0 4px;border-radius:3px}
+.ket .cot{text-align:left}
+.ket figure{margin-top:0}
+.thongdiep{font-family:var(--tieude);font-weight:700;font-size:20px;line-height:1.5;color:var(--lacam);margin-top:1.4em!important}
+.phieu{font-family:var(--sans);font-size:15px;color:var(--xam);margin:18px 0 0}
+.phieu a{color:var(--xanh);font-weight:700}
+.nguon ol{margin:6px 0 10px;padding-left:20px}
+.nguon li{margin:3px 0}
+.cot p,.sapo-bai,.hop li{text-align:justify;text-justify:inter-word;hyphens:none}
+.ket .cot p{text-align:justify}
+.ket .thongdiep{text-align:left}
+/* Phần kết */
+.ket{text-align:center;padding:48px 0 40px}
+.ket>.khauhieu,.ket>.tuyenbo,.ket>.nguon,.ket>.phieu{margin-left:auto;margin-right:auto;padding-left:22px;padding-right:22px}
+.ket>.tuyenbo{max-width:636px}
+.ket .cham{display:flex;gap:10px;justify-content:center;margin-bottom:22px}
+.ket .cham i{width:14px;height:14px;border-radius:50%}
+.khauhieu{font-family:var(--tieude);font-weight:700;font-size:clamp(28px,6vw,44px);line-height:1.25;max-width:640px;margin:0 auto 26px}
+.nut{display:inline-block;font-family:var(--sans);font-weight:700;font-size:16px;text-decoration:none;background:var(--xanh);color:#fff;padding:14px 26px;border-radius:999px}
+.tuyenbo{max-width:636px;margin:40px auto 0;font-family:var(--sans);font-size:13px;line-height:1.6;color:var(--xam);border:1px solid var(--vien);border-radius:12px;padding:16px 18px;text-align:left}
+.mucluc-dau{max-width:636px;margin:28px auto 8px;font-family:var(--sans);font-size:16px;background:#fff;border-radius:14px;padding:18px 20px}
+.mucluc-dau b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--xam);margin-bottom:8px}
+.mucluc-dau a{display:flex;gap:12px;align-items:center;padding:7px 0;text-decoration:none;border-top:1px solid var(--vien)}
+.mucluc-dau a:first-of-type{border-top:0}
+.mucluc-dau i{width:10px;height:10px;border-radius:50%;flex:none}
+.nguon{max-width:636px;margin:24px auto 0;font-family:var(--sans);font-size:13px;color:var(--xam);text-align:left}
+footer.chan{text-align:center;font-family:var(--sans);font-size:12px;color:var(--xam);padding:28px 22px 40px}
+
+/* Nhãn bản xem thử */
+.xemthu{position:fixed;bottom:14px;left:14px;z-index:40;font-family:var(--sans);font-size:12px;font-weight:700;background:var(--muc);color:#fff;padding:8px 12px;border-radius:999px;opacity:.85}
+
+@media (min-width:900px){
+  body{font-size:18px}
+  figure.rong{max-width:1100px}
+}
+</style>
+</head>
+<body>
+<div id="tiendo"></div>
+<!-- Nhãn "Bản xem thử" đã bỏ. -->
+
+<div class="thanhtren" id="thanhtren">
+  <span><b>Tây Nguyên Food</b> · Mì Chũ Rau Củ</span>
+  <button class="nutmucluc" id="nutmucluc" aria-expanded="false" aria-controls="mucluc">Mục lục</button>
+</div>
+<nav id="mucluc" aria-label="Mục lục">
+  <a href="#mo-dau"><i style="background:var(--xanh)"></i>Bát mì trong bữa cơm nhà</a>
+  <a href="#chuong-1"><i style="background:var(--ngo)"></i>Chương 1. Màu của sợi</a>
+  <a href="#chuong-2"><i style="background:var(--chumngay)"></i>Chương 2. Gạo và vùng đồi Chũ</a>
+  <a href="#chuong-3"><i style="background:var(--gac)"></i>Chương 3. Từ làng nghề đến Tây Nguyên Food</a>
+  <a href="#chuong-4"><i style="background:var(--daubiec)"></i>Chương 4. Về lại bếp nhà</a>
+  <a href="#ket"><i style="background:var(--lacam)"></i>Mỗi màu sợi, một nguồn cội rõ ràng</a>
+</nav>
+
+<!-- ============ MÀN HÌNH ĐẦU: ảnh 1, tiêu đề, tên tác giả ============ -->
+<header class="mandau">
+  <div class="khunganh"><img src="images/anh-1.webp" alt="Bát Mì Chũ Rau Củ với sợi nhiều màu đặt trên bàn ăn gia đình">
+  <div class="noidung">
+    <div class="nhan">Longform · Mì Chũ Rau Củ · Tây Nguyên Food</div>
+    <h1>Từ màu sợi đến nguồn cội<span>Hành trình để biết rõ Mì Chũ Rau Củ Tây Nguyên Food</span></h1>
+    <div class="tacgia">Nguyễn Thị Ánh Ngọc · Khoảng 7 phút đọc</div>
+    <div class="cuon">↓ CUỘN ĐỂ ĐỌC</div>
+  </div></div>
+</header>
+<div class="dainammau" aria-hidden="true"><i style="background:var(--ngo)"></i><i style="background:var(--chumngay)"></i><i style="background:var(--gac)"></i><i style="background:var(--daubiec)"></i><i style="background:var(--lacam)"></i></div>
+
+<!-- ============ THÂN BÀI ============
+     Sửa chữ: chỉ sửa phần chữ nằm giữa <p> và </p>, giữ nguyên các thẻ.
+     Thêm đoạn mới: chép nguyên một dòng <p>...</p> rồi sửa chữ bên trong. -->
+<main>
+  <div class="cot"><p class="sapo-bai">Mâm cơm nhà nào cũng có lúc cần một món sợi. Nhưng giữa hàng chục gói cùng ghi “rau củ”, “tự nhiên”, người chọn kỹ khó biết màu nào là màu thật, gạo nào là gạo thật, làm ở đâu. Bài viết này mở một gói mì có những vắt cuộn tròn đủ màu, lần theo từng màu sợi để đi về nguyên liệu, về vùng đồi Chũ, rồi trở lại bếp nhà. Mì Chũ Rau Củ Tây Nguyên Food: mỗi màu sợi dẫn về nguyên liệu và nguồn cội món Việt.</p></div>
+  <nav class="mucluc-dau" aria-label="Mục lục đầu bài"><b>Trong bài này</b>
+    <a href="#mo-dau"><i style="background:var(--xanh)"></i>Bát mì trong bữa cơm nhà</a>
+    <a href="#chuong-1"><i style="background:var(--ngo)"></i>Chương 1. Màu của sợi</a>
+    <a href="#chuong-2"><i style="background:var(--chumngay)"></i>Chương 2. Gạo và vùng đồi Chũ</a>
+    <a href="#chuong-3"><i style="background:var(--gac)"></i>Chương 3. Từ làng nghề đến Tây Nguyên Food</a>
+    <a href="#chuong-4"><i style="background:var(--daubiec)"></i>Chương 4. Về lại bếp nhà</a>
+    <a href="#ket"><i style="background:var(--lacam)"></i>Mỗi màu sợi, một nguồn cội rõ ràng</a>
+  </nav>
+
+  <!-- ============ MỞ ĐẦU ============ -->
+  <section class="chuong" id="mo-dau" style="--mau:var(--xanh)">
+    <div class="dauchuong">
+      <div class="ten">Mở đầu</div>
+      <h2>Bát mì trong bữa cơm nhà</h2>
+    </div>
+    <blockquote style="--mau:var(--gac)">
+      <p>“Tôi ngại sản phẩm quảng cáo có rau củ nhưng không ghi rõ tỷ lệ thành phần và nguồn gốc.”</p>
+      <footer>Một người tham gia khảo sát, 35–50 tuổi, Hà Nội</footer>
+    </blockquote>
+    <div class="cot">
+      <p class="mo-dau-chu">Đó là câu trả lời của một trong 30 người 35–50 tuổi tại Hà Nội mà người viết khảo sát vào tháng 12/2026. Họ không xa lạ với sợi gạo lứt hay sợi rau củ: 73,3% đã từng dùng, và gần như ai cũng biết mì Chũ. Điều khiến họ dừng tay trước kệ hàng không phải khẩu vị, mà là niềm tin.</p>
+      <p>Khi chọn một gói sợi khô, người trả lời xem hạn dùng (70,0%) và thành phần (66,7%), còn thương hiệu chỉ được 30,0% nhắc đến. Nhưng với những gói sợi gắn chữ “rau củ”, đọc kỹ nhãn cũng chưa chắc đủ. Gói nào cũng nhiều màu, gói nào cũng ghi “tự nhiên”. Có đến 73,3% người trả lời lo sợi rau củ được nhuộm bằng phẩm màu, và 70,0% thừa nhận khó phân biệt sản phẩm thật sự làm từ rau củ.</p>
+      <p>Bài viết này không trả lời bằng một lời khẳng định. Người viết mở một gói Mì Chũ Rau Củ của Tây Nguyên Food trong bếp nhà, rồi lần theo từng màu sợi: sợi làm từ gì, gạo đến từ đâu, ai đưa gói mì đến Hà Nội, và nấu thế nào cho cả nhà. Mỗi chặng chỉ dùng thông tin có nguồn, và nói rõ cả những điều chưa được công bố.</p>
+    </div>
+    <figure>
+      <img class="dohoa" src="images/do-hoa-1.webp" width="1366" height="768" alt="Biểu đồ thanh ngang: 73,3% người trả lời lo sợi rau củ dùng phẩm màu, 70,0% khó phân biệt sản phẩm làm từ rau củ thật">
+      <figcaption>Hai nỗi lo lớn nhất khi chọn sợi rau củ. Nguồn: khảo sát của tác giả với 30 người 35–50 tuổi tại Hà Nội, tháng 12/2026.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ CHƯƠNG 1. MÀU CỦA SỢI ============ -->
+  <section class="chuong" id="chuong-1" style="--mau:var(--ngo)">
+    <div class="dauchuong">
+      <div class="so">01</div><div class="vach"></div>
+      <div class="ten">Chương 1</div>
+      <h2>Màu của sợi</h2>
+    </div>
+    <div class="hoi"><span>Người mua hỏi</span>“Sợ màu rau củ là phẩm màu, ảnh trên mạng đẹp nhưng nhận hàng không giống.”</div>
+    <div class="cot">
+      <p>Gói Mì Chũ Rau Củ loại 5 vị nặng 600 gam. Mở túi ra, thứ đầu tiên thấy không phải những sợi rời mà là các vắt mì cuộn tròn, mỗi vắt một màu: vàng, đỏ cam, xanh lam, xanh rêu và tím.</p>
+    </div>
+    <figure class="doc">
+      <img src="images/anh-3.webp" alt="Nhiều vắt mì khô nhiều màu chồng lên nhau, thấy rõ từng sợi dẹt">
+      <figcaption>Các vắt mì chồng lên nhau: sợi gạo dẹt, mỏng, xếp lớp trong từng vắt.</figcaption>
+    </figure>
+    <div class="cot">
+      <p>Mặt trước bao bì ghi thành phần gồm gạo nguyên chất 70% và rau củ 30%. Năm loại rau củ được liệt kê là ngô, chùm ngây, gấc, đậu biếc và lá cẩm. Tây Nguyên Food cũng cam kết sản phẩm không dùng chất tạo màu, chất bảo quản hay chất phụ gia.</p>
+      <p>Để người đọc tự kiểm tra bằng mắt, người viết đặt các vắt mì cạnh rau củ có màu gần giống, mua ở chợ: lá cải xanh, cà rốt, cà tím và khoai lang. Đây không phải nguyên liệu thương hiệu dùng, chỉ là vật để so màu.</p>
+    </div>
+    <figure class="doc">
+      <img src="images/anh-2.webp" alt="Các vắt mì khô nhiều màu xếp thành hàng, mỗi vắt đặt cạnh một loại rau củ cùng màu để so sánh">
+      <figcaption>Các vắt mì đặt cạnh rau củ có màu gần giống để so sánh. Rau củ trong ảnh mua ở chợ, không phải nguyên liệu của sản phẩm.</figcaption>
+    </figure>
+    <div class="cot">
+      <p>Nếu đối chiếu theo màu tự nhiên, năm màu trong gói khớp với năm nguyên liệu trên nhãn: vàng của ngô, đỏ cam của gấc, xanh lam của hoa đậu biếc, xanh rêu của lá chùm ngây và tím của lá cẩm. Tuy vậy, nhãn không ghi riêng màu nào làm từ loại nào, cũng không ghi tỷ lệ của từng loại. Phép đối chiếu trên là của người viết.</p>
+      <p>Nhãn còn một dòng đáng chú ý: màu của sợi có thể khác nhau theo mùa vụ. Điều này dễ hiểu, vì màu của nông sản không giống hệt nhau giữa các vụ.</p>
+    </div>
+    <figure>
+      <img class="dohoa" src="images/do-hoa-2.webp" width="1366" height="768" alt="Năm ô màu của các vắt mì, mỗi ô kèm tên loại rau củ trên nhãn có màu tương ứng: ngô, gấc, đậu biếc, chùm ngây, lá cẩm">
+      <figcaption>Đối chiếu theo màu tự nhiên của người viết; nhãn không ghi màu nào làm từ loại rau củ nào.</figcaption>
+    </figure>
+    <div class="hop" style="--mau:var(--ngo)">
+      <h3>Trên nhãn loại 5 vị ghi gì</h3>
+      <ul>
+        <li>Gạo nguyên chất 70%</li>
+        <li>Rau củ 30%: ngô, chùm ngây, gấc, đậu biếc, lá cẩm</li>
+        <li>Màu sợi có thể khác nhau theo mùa vụ</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CHƯƠNG 2. GẠO VÀ VÙNG ĐỒI CHŨ ============ -->
+  <section class="chuong" id="chuong-2" style="--mau:var(--chumngay)">
+    <div class="dauchuong">
+      <div class="so">02</div><div class="vach"></div>
+      <div class="ten">Chương 2</div>
+      <h2>Gạo và vùng đồi Chũ</h2>
+    </div>
+    <div class="hoi"><span>Người mua hỏi</span>“Tôi muốn xem bao bì còn nguyên, thời hạn sử dụng và thông tin người làm ở làng nghề.”</div>
+    <div class="cot">
+      <p>Bảy phần mười mỗi vắt mì là gạo, nên câu hỏi tiếp theo là gạo đến từ đâu. Tây Nguyên Food giới thiệu Mì Chũ Rau Củ là đặc sản vùng đất đồi Chũ, sợi mì mang mùi gạo bao thai Hồng và do nghệ nhân làm qua nhiều công đoạn.</p>
+      <p>Chũ là vùng đồi thuộc Lục Ngạn, trước đây thuộc tỉnh Bắc Giang, từ ngày 01/7/2025 thuộc tỉnh Bắc Ninh. Theo Tạp chí Công Thương, mì Chũ được làm từ gạo bao thai Hồng trồng ngay trên vùng đất đồi này, với nguồn nước lấy từ vùng núi đồi sông Lục. Nghề làm mì ở đây đã thành làng nghề: bình quân mỗi ngày, làng nghề sản xuất và tiêu thụ gần 30 tấn mì gạo.</p>
+      <p>Bên cạnh mì gạo truyền thống, người làm mì Chũ đã phát triển các dòng mì từ rau, củ, quả như mì gấc, mì hoa đậu biếc, mì chùm ngây, mì nghệ và mì gạo lứt. Ba trong số đó là gấc, đậu biếc và chùm ngây, cũng có mặt trên nhãn gói mì đang mở trong bếp. Món mì mà nhiều gia đình Hà Nội đã quen vì thế có một địa chỉ cụ thể trên bản đồ, không phải một khái niệm “làng nghề” chung chung.</p>
+    </div>
+    <figure>
+      <img class="dohoa" src="images/do-hoa-3.webp" width="1366" height="768" alt="Bản đồ đánh dấu vùng đồi Chũ và Hà Nội">
+      <figcaption>Từ vùng đồi Chũ về Hà Nội.</figcaption>
+    </figure>
+    <div class="cot">
+      <p>Có một điều người đọc cần biết: nhãn và website của Tây Nguyên Food chưa nêu tên cơ sở hay hộ làm sợi mì tại vùng Chũ. Thông tin về làng nghề ở trên là thông tin chung của cả vùng, lấy từ báo chí. Nó cho biết sợi mì thuộc về truyền thống nào, nhưng chưa cho biết bàn tay nào làm ra gói mì này.</p>
+    </div>
+  </section>
+
+  <!-- ============ CHƯƠNG 3. TỪ LÀNG NGHỀ ĐẾN TÂY NGUYÊN FOOD ============ -->
+  <section class="chuong" id="chuong-3" style="--mau:var(--gac)">
+    <div class="dauchuong">
+      <div class="so">03</div><div class="vach"></div>
+      <div class="ten">Chương 3</div>
+      <h2>Từ làng nghề đến Tây Nguyên Food</h2>
+    </div>
+    <div class="hoi"><span>Người mua cần</span>“Có tem truy xuất nguồn gốc quét mã được, ghi rõ địa chỉ cơ sở sản xuất.”</div>
+    <div class="cot">
+      <p>Nhiều người sẽ hỏi: vì sao một thương hiệu mang tên Tây Nguyên lại bán đặc sản của vùng đồi phía bắc? Câu trả lời nằm ở cách Tây Nguyên Food tự giới thiệu. Ra đời năm 2019 với tôn chỉ “Ăn sạch – Sống khoẻ”, thương hiệu chọn ba giá trị cốt lõi là Tự nhiên, Dinh dưỡng và Uy tín, trong đó Tự nhiên nghĩa là sản phẩm chế biến thủ công tại các làng nghề truyền thống. Tây Nguyên không phải nơi làm ra sợi mì; Tây Nguyên Food là đơn vị tìm sản phẩm từ làng nghề, đóng gói và đưa đến người mua.</p>
+      <p>Vậy trên gói mì, điều gì đã được công bố? Nhãn ghi thành phần và tỷ lệ gạo, rau củ. Nhà máy đóng gói đạt tiêu chuẩn ISO 22000:2018 và HACCP; đơn vị đóng gói và chịu trách nhiệm là Công ty Trách nhiệm hữu hạn Xuất nhập khẩu Tây Nguyên tại Thành phố Hồ Chí Minh. Hạn dùng là 12 tháng kể từ ngày sản xuất, bảo quản nơi khô ráo, tránh ánh sáng trực tiếp.</p>
+    </div>
+    <figure class="doc">
+      <img src="images/anh-4.webp" alt="Mặt trước bao bì Mì Chũ Rau Củ loại 5 vị, ghi thành phần gạo nguyên chất 70% và rau củ 30%">
+      <figcaption>Mặt trước bao bì loại 5 vị: thành phần, hướng dẫn dùng, hạn dùng và tiêu chuẩn của nhà máy đóng gói.</figcaption>
+    </figure>
+    <div class="cot">
+      <p>Điều chưa được công bố cũng cần nói rõ: tên cơ sở làm sợi mì, tỷ lệ của từng loại rau củ, màu nào làm từ loại nào, và thành phần cụ thể của loại 8 vị. Người mua muốn chắc chắn hơn có thể hỏi thương hiệu ba câu: sợi mì do cơ sở nào làm, mỗi màu dùng loại rau củ nào với tỷ lệ bao nhiêu, và lô hàng có kết quả kiểm nghiệm hay không. Bao bì có in mã QR, nhưng mã này hiện dẫn về trang chủ website, chưa dẫn đến thông tin nguồn gốc của sản phẩm.</p>
+    </div>
+  </section>
+
+  <!-- ============ CHƯƠNG 4. VỀ LẠI BẾP NHÀ ============ -->
+  <section class="chuong" id="chuong-4" style="--mau:var(--daubiec)">
+    <div class="dauchuong">
+      <div class="so">04</div><div class="vach"></div>
+      <div class="ten">Chương 4</div>
+      <h2>Về lại bếp nhà</h2>
+    </div>
+    <div class="hoi"><span>Người mua hỏi</span>“Tôi ngại mua về rồi sợi bị khô hoặc có mùi rau củ khó ăn, không hợp khẩu vị gia đình.”</div>
+    <div class="cot">
+      <p>Trong khảo sát, 12 trên 30 người nhắc đến khẩu vị, khẩu phần hoặc cách nấu. Vì thế chặng cuối của hành trình quay về bếp nhà. Theo hướng dẫn của thương hiệu, với món nước, mì được trụng trong nước sôi từ 3 đến 5 phút. Với món xào, mì được ngâm nước lạnh từ 5 đến 7 phút cho mềm rồi mới cho vào chảo. Mì cũng dùng được để nhúng lẩu.</p>
+      <p>Video dưới đây ghi lại lần nấu thử tại bếp nhà người viết: vắt mì thả vào nồi nước sôi, bung dần thành sợi, rồi thành một bát mì trộn.</p>
+    </div>
+    <div class="video">
+      <video src="video/tu-vat-mi-den-bat-mi.mp4" poster="video/anh-bia-video.jpg" controls playsinline preload="metadata" aria-label="Video khoảng 20 giây: thả vắt mì vào nồi nước sôi, vắt mì bung thành sợi, rồi thành bát mì trộn hoàn chỉnh"></video>
+    </div>
+    <div class="cot">
+      <p>Sau khi trụng, sợi mềm và vẫn giữ màu, chỉ nhạt hơn lúc còn khô. Một người tham gia khảo sát muốn biết “thông tin khẩu phần tính theo sợi khô”. Để trả lời câu hỏi đó, người viết tự cân khi nấu thử: một vắt mì khô nặng khoảng 100 gam, vừa đủ cho một người ăn. Gói 600 gam vì thế nấu được khoảng sáu suất.</p>
+    </div>
+    <figure class="doc">
+      <img src="images/anh-5.webp" alt="Bát mì đã trụng đặt cạnh vài vắt mì khô cuộn tròn">
+      <figcaption>Bát mì loại 5 vị sau khi trụng, cạnh các vắt mì còn khô; nắm sợi thẳng phía sau là loại 8 vị.</figcaption>
+    </figure>
+    <div class="cot">
+      <p>Với gia đình chưa quen, có thể bắt đầu từ một món nước nấu như khi nấu bún, phở. Sợi mì làm chủ yếu từ gạo, nên vẫn là vị sợi gạo quen thuộc trong bữa cơm nhà. Nếu ngại mua nhiều khi chưa biết cả nhà có thích hay không, gói 600 gam của loại 5 vị là lựa chọn nhỏ hơn gói 1 kilôgam của loại 8 vị.</p>
+    </div>
+    <figure class="doc">
+      <img src="images/anh-6.webp" alt="Đũa gắp sợi mì vừa trụng lên khỏi nồi nước sôi">
+      <figcaption>Gắp sợi lên khỏi nồi sau vài phút trụng.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ PHẦN KẾT ============ -->
+  <section class="ket chuong" id="ket" style="--mau:var(--lacam)">
+    <figure class="doc">
+      <img src="images/anh-7.webp" alt="Đũa gắp sợi mì tròn màu hồng của loại 8 vị lên từ bát, phía sau là gói Mì Chũ Rau Củ loại 5 vị">
+      <figcaption>Sợi tròn màu hồng trên đũa thuộc Mì Chũ Rau Củ loại 8 vị; gói phía sau là loại 5 vị. Thành phần cụ thể của loại 8 vị chưa được công bố.</figcaption>
+    </figure>
+    <div class="cot ket-chu">
+      <p>Bát mì lại về trên bàn ăn, nơi hành trình bắt đầu. Lần theo năm màu sợi, người đọc đã đi qua nhãn bao bì với gạo nguyên chất 70% và rau củ 30%, qua vùng đồi Chũ với gạo bao thai Hồng và một làng nghề làm gần 30 tấn mì mỗi ngày, rồi về lại bếp nhà với vài phút trụng sợi. Vẫn còn những câu gói mì chưa trả lời, và người mua có quyền hỏi tiếp.</p>
+      <p class="thongdiep">Mì Chũ Rau Củ Tây Nguyên Food: mỗi màu sợi dẫn về nguyên liệu và nguồn cội món Việt.</p>
+    </div>
+    <div class="cham" aria-hidden="true"><i style="background:var(--ngo)"></i><i style="background:var(--chumngay)"></i><i style="background:var(--gac)"></i><i style="background:var(--daubiec)"></i><i style="background:var(--lacam)"></i></div>
+    <p class="khauhieu">Mỗi màu sợi, một nguồn cội rõ ràng</p>
+    <a class="nut" href="https://taynguyenfood.vn/my-chu-rau-cu-5-vi-600gr" target="_blank" rel="noopener">Xem thông tin Mì Chũ Rau Củ</a>
+    <p class="phieu">Đọc xong, bạn giúp người viết trả lời <a href="https://forms.gle/WYKKUd3YGyPkhnbv7" target="_blank" rel="noopener">phiếu sau đọc</a> (khoảng 2 phút).</p>
+    <div class="tuyenbo">Sản phẩm học tập thuộc học phần Xây dựng sản phẩm truyền thông, không phải nội dung quảng cáo chính thức của Tây Nguyên Food.</div>
+    <div class="nguon"><b>Nguồn tham khảo</b>
+      <ol>
+        <li>Tây Nguyên Food. (n.d.). Website chính thức và nhãn bao bì Mì Chũ Rau Củ loại 5 vị.</li>
+        <li>Tạp chí Công Thương. (n.d.). Mỳ Chũ Bắc Giang: Kết tinh giá trị cội nguồn.</li>
+        <li>Quốc hội. (2025). Nghị quyết số 202/2025/QH15 về việc sắp xếp đơn vị hành chính cấp tỉnh.</li>
+        <li>Khảo sát của tác giả với 30 người 35–50 tuổi tại Hà Nội, tháng 12/2026.</li>
+      </ol>
+      Ảnh, đồ họa và video do tác giả tự thực hiện. Nhạc nền video: Smooth City Rhythms, Gummy MusicLab. Nền bản đồ © OpenStreetMap contributors.
+    </div>
+  </section>
+</main>
+<footer class="chan">© 2026 Nguyễn Thị Ánh Ngọc · Sản phẩm học tập</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('tiendo'), top=document.getElementById('thanhtren'),
+      btn=document.getElementById('nutmucluc'), toc=document.getElementById('mucluc'),
+      hero=document.querySelector('.mandau');
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0? h.scrollTop/max*100:0)+'%';
+    top.classList.toggle('hien', h.scrollTop>hero.offsetHeight*0.6);
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  btn.addEventListener('click',function(){var o=toc.classList.toggle('mo');btn.setAttribute('aria-expanded',o)});
+  toc.addEventListener('click',function(e){if(e.target.closest('a')){toc.classList.remove('mo');btn.setAttribute('aria-expanded',false)}});
+  var links={}; toc.querySelectorAll('a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){Object.values(links).forEach(function(a){a.classList.remove('dangdoc')});
+        var a=links[e.target.id]; if(a) a.classList.add('dangdoc');}})},{rootMargin:'-40% 0px -55% 0px'});
+    document.querySelectorAll('section.chuong').forEach(function(s){io.observe(s)});
+  }
+})();
+</script>
+</body>
+</html>
